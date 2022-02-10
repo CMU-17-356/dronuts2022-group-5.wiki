@@ -1,3 +1,5 @@
-<summary>Brian</summary>
-
-test
+<details>
+  <summary>Brian</summary>
+  
+  test
+</details>
