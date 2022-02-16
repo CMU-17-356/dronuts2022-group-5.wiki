@@ -9,9 +9,5 @@ Figma prototypes:
 https://www.figma.com/file/MbIXx3NfMBpHdFgku1y6Sf/Dronut-Designs?node-id=0%3A1
 
 
-Story prototypes
-- https://github.com/CMU-17-356/dronuts2022-group-5/wiki/Heng
-- https://github.com/CMU-17-356/dronuts2022-group-5/wiki/Brian
-- https://github.com/CMU-17-356/dronuts2022-group-5/wiki/Krati
-- https://github.com/CMU-17-356/dronuts2022-group-5/wiki/Zhechun
-- https://github.com/CMU-17-356/dronuts2022-group-5/wiki/Adam-Wang-Prototype
+Paper prototypes:
+https://github.com/CMU-17-356/dronuts2022-group-5/wiki/Paper-Prototypes
