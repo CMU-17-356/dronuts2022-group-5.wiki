@@ -1,5 +1,5 @@
 Customer
-`
+```
 {
     username: string,      // unique, url-safe
     password: string,      // hashed
@@ -9,4 +9,4 @@ Customer
     savedPickupPoints: [PickupPoint]
     orders: [Order]
 }
-`
+```
